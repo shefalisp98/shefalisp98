@@ -7,7 +7,6 @@ AI/ML Software Engineer and Technical Consultant with **7+ years of experience**
 My work spans **Large Language Models, computer vision, machine learning, and applied AI**, alongside web and cloud architecture. I enjoy solving complex engineering problems and turning emerging AI capabilities into practical, production-ready systems.
 
 ### 🛠️ Tech Stack
-
 ---
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -32,7 +31,6 @@ My work spans **Large Language Models, computer vision, machine learning, and ap
 ![Data Structures and Algorithms](https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-5D4037?style=for-the-badge)
 
 ### 🤝 Connect
-
 ---
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shefali-patil-sp98/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shefali-patil-sp98/)
