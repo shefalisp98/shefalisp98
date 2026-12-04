@@ -29,7 +29,6 @@ My work spans **Large Language Models, computer vision, machine learning, and ap
 ![Cloud Architecture](https://img.shields.io/badge/Cloud%20Architecture-1565C0?style=for-the-badge)
 ![Data Structures and Algorithms](https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-5D4037?style=for-the-badge)
 
-### 🤝 Connect
----
+## 🤝 Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shefali-patil-sp98/)
