@@ -6,8 +6,7 @@ AI/ML Software Engineer and Technical Consultant with **7+ years of experience**
 
 My work spans **Large Language Models, computer vision, machine learning, and applied AI**, alongside web and cloud architecture. I enjoy solving complex engineering problems and turning emerging AI capabilities into practical, production-ready systems.
 
-### 🛠️ Tech Stack
----
+## 🛠️ Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C%23](https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white)
